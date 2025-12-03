@@ -1,0 +1,576 @@
+{
+  "AQodnaXpgDl": {
+    "tags": [
+      "NO_SWING",
+      "AUDIO_AVAILABLE",
+      "USER_ALIGNMENT",
+      "REFINED_ALIGNMENT",
+      "MELODY",
+      "HARMONY"
+    ],
+    "split": "VALID",
+    "hooktheory": {
+      "id": "AQodnaXpgDl",
+      "artist": "of-monsters-and-men",
+      "song": "little-talks",
+      "annotators": [
+        "JewFroNinja",
+        "Miubot555",
+        "tierneybopper",
+        "Vaz123",
+        "cole456"
+      ],
+      "urls": {
+        "artist": "https://www.hooktheory.com/theorytab/artists/o/of-monsters-and-men",
+        "song": "https://www.hooktheory.com/theorytab/view/of-monsters-and-men/little-talks",
+        "clip": "https://hookpad.hooktheory.com/?idOfSong=AQodnaXpgDl"
+      }
+    },
+    "youtube": {
+      "id": "ghb6eDopW8I",
+      "url": "https://www.youtube.com/watch?v=ghb6eDopW8I",
+      "duration": 254.15403628117915
+    },
+    "alignment": {
+      "swing": "STRAIGHT",
+      "user": {
+        "beats": [
+          0,
+          64
+        ],
+        "times": [
+          0.3999575676878746,
+          18.805274910122847
+        ]
+      },
+      "refined": {
+        "beats": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ],
+        "times": [
+          0.39,
+          0.69,
+          0.98,
+          1.29,
+          1.58,
+          1.87,
+          2.16,
+          2.46,
+          2.75,
+          3.03,
+          3.32,
+          3.62,
+          3.91,
+          4.2,
+          4.49,
+          4.78,
+          5.07,
+          5.36,
+          5.64,
+          5.93,
+          6.23,
+          6.52,
+          6.81,
+          7.09,
+          7.38,
+          7.67,
+          7.95,
+          8.24,
+          8.53,
+          8.82,
+          9.12,
+          9.41,
+          9.7,
+          9.98,
+          10.28,
+          10.57,
+          10.86,
+          11.15,
+          11.44,
+          11.73,
+          12.02,
+          12.31,
+          12.59,
+          12.89,
+          13.18,
+          13.47,
+          13.75,
+          14.04,
+          14.34,
+          14.62,
+          14.92,
+          15.21,
+          15.5,
+          15.78,
+          16.08,
+          16.37,
+          16.66,
+          16.94,
+          17.24,
+          17.52,
+          17.81,
+          18.1,
+          18.4,
+          18.68,
+          18.97
+        ]
+      }
+    },
+    "annotations": {
+      "num_beats": 64,
+      "meters": [
+        {
+          "beat": 0,
+          "beats_per_bar": 4,
+          "beat_unit": 4
+        }
+      ],
+      "keys": [
+        {
+          "beat": 0,
+          "tonic_pitch_class": 10,
+          "scale_degree_intervals": [
+            2,
+            1,
+            2,
+            2,
+            1,
+            2
+          ]
+        }
+      ],
+      "melody": [
+        {
+          "onset": 0,
+          "offset": 0.5,
+          "octave": 0,
+          "pitch_class": 5
+        },
+        {
+          "onset": 1,
+          "offset": 1.5,
+          "octave": 0,
+          "pitch_class": 5
+        },
+        {
+          "onset": 2,
+          "offset": 3,
+          "octave": 0,
+          "pitch_class": 5
+        },
+        {
+          "onset": 3,
+          "offset": 4,
+          "octave": 0,
+          "pitch_class": 1
+        },
+        {
+          "onset": 4,
+          "offset": 5.5,
+          "octave": 0,
+          "pitch_class": 5
+        },
+        {
+          "onset": 5.5,
+          "offset": 7.0,
+          "octave": 0,
+          "pitch_class": 1
+        },
+        {
+          "onset": 7,
+          "offset": 12,
+          "octave": 0,
+          "pitch_class": 5
+        },
+        {
+          "onset": 12,
+          "offset": 16,
+          "octave": 0,
+          "pitch_class": 8
+        },
+        {
+          "onset": 16,
+          "offset": 16.5,
+          "octave": 0,
+          "pitch_class": 5
+        },
+        {
+          "onset": 17,
+          "offset": 17.5,
+          "octave": 0,
+          "pitch_class": 5
+        },
+        {
+          "onset": 18,
+          "offset": 19,
+          "octave": 0,
+          "pitch_class": 5
+        },
+        {
+          "onset": 19,
+          "offset": 20,
+          "octave": 0,
+          "pitch_class": 1
+        },
+        {
+          "onset": 20,
+          "offset": 21.5,
+          "octave": 0,
+          "pitch_class": 5
+        },
+        {
+          "onset": 21.5,
+          "offset": 23.0,
+          "octave": 0,
+          "pitch_class": 3
+        },
+        {
+          "onset": 23,
+          "offset": 28,
+          "octave": 0,
+          "pitch_class": 1
+        },
+        {
+          "onset": 28,
+          "offset": 29.5,
+          "octave": 0,
+          "pitch_class": 0
+        },
+        {
+          "onset": 29.5,
+          "offset": 31.0,
+          "octave": 0,
+          "pitch_class": 1
+        },
+        {
+          "onset": 31,
+          "offset": 32,
+          "octave": 0,
+          "pitch_class": 3
+        },
+        {
+          "onset": 32,
+          "offset": 32.5,
+          "octave": 0,
+          "pitch_class": 5
+        },
+        {
+          "onset": 33,
+          "offset": 33.5,
+          "octave": 0,
+          "pitch_class": 5
+        },
+        {
+          "onset": 34,
+          "offset": 35,
+          "octave": 0,
+          "pitch_class": 5
+        },
+        {
+          "onset": 35,
+          "offset": 36,
+          "octave": 0,
+          "pitch_class": 1
+        },
+        {
+          "onset": 36,
+          "offset": 37.5,
+          "octave": 0,
+          "pitch_class": 5
+        },
+        {
+          "onset": 37.5,
+          "offset": 39.0,
+          "octave": 0,
+          "pitch_class": 1
+        },
+        {
+          "onset": 39,
+          "offset": 44,
+          "octave": 0,
+          "pitch_class": 5
+        },
+        {
+          "onset": 44,
+          "offset": 48,
+          "octave": 0,
+          "pitch_class": 8
+        },
+        {
+          "onset": 48,
+          "offset": 48.5,
+          "octave": 0,
+          "pitch_class": 5
+        },
+        {
+          "onset": 49,
+          "offset": 49.5,
+          "octave": 0,
+          "pitch_class": 5
+        },
+        {
+          "onset": 50,
+          "offset": 51,
+          "octave": 0,
+          "pitch_class": 5
+        },
+        {
+          "onset": 51,
+          "offset": 52,
+          "octave": 0,
+          "pitch_class": 8
+        },
+        {
+          "onset": 52,
+          "offset": 53.5,
+          "octave": 0,
+          "pitch_class": 5
+        },
+        {
+          "onset": 53.5,
+          "offset": 55.0,
+          "octave": 0,
+          "pitch_class": 3
+        },
+        {
+          "onset": 55,
+          "offset": 60,
+          "octave": 0,
+          "pitch_class": 1
+        },
+        {
+          "onset": 60,
+          "offset": 64,
+          "octave": 0,
+          "pitch_class": 0
+        }
+      ],
+      "harmony": [
+        {
+          "onset": 0,
+          "offset": 4,
+          "root_pitch_class": 10,
+          "root_position_intervals": [
+            3,
+            4
+          ],
+          "inversion": 0
+        },
+        {
+          "onset": 4,
+          "offset": 8,
+          "root_pitch_class": 6,
+          "root_position_intervals": [
+            4,
+            3
+          ],
+          "inversion": 0
+        },
+        {
+          "onset": 8,
+          "offset": 12,
+          "root_pitch_class": 1,
+          "root_position_intervals": [
+            4,
+            3
+          ],
+          "inversion": 0
+        },
+        {
+          "onset": 12,
+          "offset": 16,
+          "root_pitch_class": 8,
+          "root_position_intervals": [
+            4,
+            3
+          ],
+          "inversion": 0
+        },
+        {
+          "onset": 16,
+          "offset": 20,
+          "root_pitch_class": 10,
+          "root_position_intervals": [
+            3,
+            4
+          ],
+          "inversion": 0
+        },
+        {
+          "onset": 20,
+          "offset": 24,
+          "root_pitch_class": 6,
+          "root_position_intervals": [
+            4,
+            3
+          ],
+          "inversion": 0
+        },
+        {
+          "onset": 24,
+          "offset": 28,
+          "root_pitch_class": 1,
+          "root_position_intervals": [
+            4,
+            3
+          ],
+          "inversion": 0
+        },
+        {
+          "onset": 28,
+          "offset": 32,
+          "root_pitch_class": 8,
+          "root_position_intervals": [
+            4,
+            3
+          ],
+          "inversion": 0
+        },
+        {
+          "onset": 32,
+          "offset": 36,
+          "root_pitch_class": 10,
+          "root_position_intervals": [
+            3,
+            4
+          ],
+          "inversion": 0
+        },
+        {
+          "onset": 36,
+          "offset": 40,
+          "root_pitch_class": 6,
+          "root_position_intervals": [
+            4,
+            3
+          ],
+          "inversion": 0
+        },
+        {
+          "onset": 40,
+          "offset": 44,
+          "root_pitch_class": 1,
+          "root_position_intervals": [
+            4,
+            3
+          ],
+          "inversion": 0
+        },
+        {
+          "onset": 44,
+          "offset": 48,
+          "root_pitch_class": 8,
+          "root_position_intervals": [
+            4,
+            3
+          ],
+          "inversion": 0
+        },
+        {
+          "onset": 48,
+          "offset": 52,
+          "root_pitch_class": 10,
+          "root_position_intervals": [
+            3,
+            4
+          ],
+          "inversion": 0
+        },
+        {
+          "onset": 52,
+          "offset": 56,
+          "root_pitch_class": 6,
+          "root_position_intervals": [
+            4,
+            3
+          ],
+          "inversion": 0
+        },
+        {
+          "onset": 56,
+          "offset": 60,
+          "root_pitch_class": 1,
+          "root_position_intervals": [
+            4,
+            3
+          ],
+          "inversion": 0
+        },
+        {
+          "onset": 60,
+          "offset": 64,
+          "root_pitch_class": 8,
+          "root_position_intervals": [
+            4,
+            3
+          ],
+          "inversion": 0
+        }
+      ]
+    }
+  }
+}

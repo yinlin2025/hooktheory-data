@@ -1,0 +1,16 @@
+对于模型复现可以进行这项工作，要是数据集不建议用这个，因为Hooktheory上的标注是通过哈希值生成唯一ID，而里面的数据有版本好，不止更改过一遍，所以是无法识别里面三分之一左右的数据
+
+首先下载官方的https://github.com/chrisdonahue/sheetsage里面的
+Hooktheory.json.gz, full dataset as simplified, MIR-friendly JSON
+里面的是完全标注好的，当然里面的原始文件是从这里清洗出来的
+Hooktheory_Raw.json.gz, full dataset as raw, proprietary functional format from HookTheory
+你需要写个代码去获取里面单个文件的格式
+文件描述：
+节拍方面
+我们调出里面的其中一个对应的json和rawjson，发现里面是没有节拍标注的，json里面的是纯人工标注和对齐
+音高方面
+在网站里面我们可以获取这个锻炼的旋律和和弦信息，也是rawjson和json里面的核心信息，只有通过对比
+
+网站直接复制的json（只有和弦和音高，下面简称copy_json），github提供的json（下面检测sg_json），从网站爬虫获取的json(下面简称api_json）三个进行对比即可
+我们发现，copy_json用于简单核对没把握的。sg_json和api_json两个是作为主要的对比
+api并没有封，直接把rawjson里面提到的api进行爬取即可，不会风控，直接国内电脑+梯子即可

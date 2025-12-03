@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HookTheory数据处理流程图</title>
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@10.6.1/dist/mermaid.min.js"></script>
+    <script>mermaid.initialize({startOnLoad:true});</script>
+</head>
+<body>
+    <div class="mermaid">
+        graph TD
+        A[开始] --> B[下载官方数据集]
+        B --> C[Hooktheory_Raw.json.gz]
+        B --> D[Hooktheory.json.gz]
+        C --> E[提取单个条目，获取API URL]
+        E --> F[可爬取API，得到api_json，也可以直接用]
+        D --> G[读取简化数据集，得到sg_json]
+        F --> H[对比raw_json/api_json和sg_json]
+        G --> H
+        H --> I[研究sg_json是怎么制作的]
+        I --> J[结束]
+    </div>
+</body>
+</html>
